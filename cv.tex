@@ -17,12 +17,18 @@
 \input{glyphtounicode}
 \pdfgentounicode=1
 \pdfinterwordspaceon
-\usepackage[sfdefault,lf]{carlito}
+\usepackage[sfdefault]{inter}
+\renewcommand{\familydefault}{\sfdefault}
 \usepackage{microtype}
 \DisableLigatures{encoding = *, family = *}
 \hyphenpenalty=10000
 \exhyphenpenalty=10000
 
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{222222}
+\definecolor{accent}{HTML}{1F4E79}
+\definecolor{meta}{HTML}{5B6470}
+\definecolor{rule}{HTML}{C9D1DA}
 \usepackage{enumitem}
 \usepackage{needspace}
 \usepackage[hidelinks]{hyperref}
@@ -31,88 +37,90 @@
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
-\renewcommand{\normalsize}{\fontsize{10.5pt}{13.4pt}\selectfont}
-\setlist[itemize]{label=\textbullet, leftmargin=1.15em, labelsep=0.5em, itemsep=1.2pt, parsep=0pt, topsep=2pt, partopsep=0pt}
+\renewcommand{\normalsize}{\fontsize{9.5pt}{12.9pt}\selectfont}
+\setlist[itemize]{label=\textcolor{accent}{\textbullet}, leftmargin=1.1em, labelsep=0.5em, itemsep=1.6pt, parsep=0pt, topsep=2.5pt, partopsep=0pt}
 
-\newcommand{\cvsection}[1]{\needspace{3\baselineskip}\vspace{9pt}{\fontsize{11pt}{13pt}\selectfont\bfseries #1\par}\vspace{2pt}\hrule height 0.5pt\vspace{5pt}}
-\newcommand{\cvrow}[2]{#1 | #2\par}
-\newcommand{\cvgroup}[1]{\needspace{3\baselineskip}\vspace{5pt}\textbf{#1}\par}
+\newcommand{\cvsection}[1]{\needspace{3\baselineskip}\vspace{11pt}{\fontsize{11.5pt}{14pt}\selectfont\bfseries\color{accent}#1\par}\vspace{3pt}{\color{rule}\hrule height 0.6pt}\vspace{6pt}}
+\newcommand{\cvtitle}[1]{\needspace{4\baselineskip}{\fontsize{10.5pt}{13pt}\selectfont\bfseries #1\par}}
+\newcommand{\cvmeta}[1]{{\color{meta}#1\par}}
+\newcommand{\cvgroup}[1]{\needspace{3\baselineskip}\vspace{6pt}\textbf{#1}\par}
 
 \begin{document}
 \raggedright
 \normalsize
+\color{ink}
 
-{\centering{\fontsize{23pt}{27pt}\selectfont\bfseries Kunal Pahwa\par}\vspace{2pt}}
-{\centering{\fontsize{11.5pt}{14pt}\selectfont Engineering Lead | Generative AI, AI Agents, Full-Stack Platforms\par}\vspace{2pt}}
-{\centering New Delhi, India | +91 97179 65210 | \href{mailto:kunalpahwa2708@gmail.com}{kunalpahwa2708@gmail.com} | \href{https://linkedin.com/in/kunal-pahwa}{linkedin.com/in/kunal-pahwa}\par}
-\cvsection{SUMMARY}
-Engineering lead with 6+ years of experience building and shipping AI and full-stack products for global enterprises, including Fortune 100 clients, at BCG X and Accenture. Leads cross-functional delivery end to end: system design, sprint and release planning, code review and client stakeholder management, while staying hands-on in the code. Core stack: TypeScript, Python, React, Next.js, Node.js, PostgreSQL, Terraform, GCP, AWS, Azure.\par
-\cvsection{WORK EXPERIENCE}
-\needspace{4\baselineskip}\cvrow{\textbf{BCG X (Boston Consulting Group)}}{New Delhi, India}
-\cvrow{\textit{Senior Delivery AI Software Engineer (Build Lead)}}{May 2023 - Present}
-\cvgroup{Build Lead, veterinary e-commerce platform for a global animal-health company}
+{\fontsize{24pt}{28pt}\selectfont\bfseries Kunal Pahwa\par}\vspace{4pt}
+{\fontsize{11.5pt}{14pt}\selectfont\color{accent}Engineering Lead | Generative AI, AI Agents, Full-Stack Platforms\par}\vspace{4pt}
+{\fontsize{9pt}{12pt}\selectfont\color{meta}New Delhi, India | +91 97179 65210 | \href{mailto:kunalpahwa2708@gmail.com}{kunalpahwa2708@gmail.com} | \href{https://linkedin.com/in/kunal-pahwa}{linkedin.com/in/kunal-pahwa}\par}
+\cvsection{Summary}
+I\textquotesingle{}m an engineering lead at BCG X, and I like taking products from a blank page to production with a small team, shaping the architecture, planning the work and still writing a good share of the code. Over six years at BCG X and Accenture I\textquotesingle{}ve shipped AI and full-stack products for global companies, including Fortune 100 clients. Lately much of my work is on AI agents that write production code alongside the team, and on keeping what they produce easy for people to maintain.\par
+\cvsection{Experience}
+\cvtitle{Senior Delivery AI Software Engineer (Build Lead)}
+\cvmeta{BCG X (Boston Consulting Group) | New Delhi, India | May 2023 - Present}
+\cvgroup{Build Lead, pet-medicine e-commerce platform for a global animal-health company}
 \begin{itemize}
-  \item Own end-to-end delivery of a three-portal e-commerce platform (pet-owner storefront, veterinary clinic portal, operations console), leading 3 engineers across system and data architecture, UI and implementation.
-  \item Shipped the first alpha release in \textbf{under 10 weeks} and stood up a QA environment for testing with veterinary clinics.
-  \item Designed the system: Next.js portals on a TypeScript, Node.js and Express core API and a MedusaJS commerce engine over PostgreSQL and Redis, serverless on Google Cloud Run; recorded \textbf{80+ architecture decisions} as ADRs.
-  \item Moved catalog, cart, checkout, orders and pricing onto MedusaJS after a proof of concept, replacing an in-flight hand-built backend, and integrated Stripe, SAP Customer Data Cloud, Salsify, Twilio and SendGrid.
-  \item Built the CI/CD and infrastructure as code: Terraform-managed dev and QA environments, GitHub Actions pipelines with Docker builds, automated testing and CodeQL security scanning, and a preview deployment for every pull request.
-  \item Run the engineering backlog and sprint and release planning (\textbf{160+ tickets} written), turning product and Figma design requirements into specifications that engineers and coding agents can execute.
-  \item Work cross-functionally with the client\textquotesingle{}s product, design, security, data and privacy teams; led a security review that tightened network access.
+  \item Lead a team of 3 engineers and own delivery end to end on a platform with three portals, one each for pet owners, veterinary clinics and the client\textquotesingle{}s operations team.
+  \item Shipped the first alpha in \textbf{under 10 weeks}, then put it in front of veterinary clinics for testing.
+  \item Designed the system (React and Next.js, a TypeScript Node.js API, MedusaJS, PostgreSQL and Redis, serverless on Google Cloud Run) and recorded the reasoning in 80+ architecture decision records for whoever joins next.
+  \item Proposed swapping a half-built custom commerce backend for MedusaJS, backed the idea with a proof of concept, then moved catalog, cart, checkout, orders and pricing onto it.
+  \item Connected payments through Stripe, customer accounts through SAP Customer Data Cloud, product data from Salsify, and texts and emails through Twilio and SendGrid.
+  \item Built the CI/CD pipeline (GitHub Actions, Docker and Terraform infrastructure as code) so every pull request gets its own preview environment, automated testing and a CodeQL security scan before anyone reviews it.
+  \item Run sprint and release planning, turning product ideas and Figma designs into tickets clear enough for an engineer or a coding agent to pick up (160+ written so far).
+  \item Work with client stakeholders in product, design, security and privacy; led a security review that tightened network access.
 \end{itemize}
-\cvgroup{Creator, autonomous software delivery pipeline (BCG X internal tool)}
+\cvgroup{Creator, AI agent pipeline that turns Jira tickets into pull requests (BCG X internal tool)}
 \begin{itemize}
-  \item Built a multi-agent system on Claude Managed Agents that automates the SDLC from Jira ticket to pull request: coordinator, implementer and reviewer agents write code and tests and answer review comments.
-  \item In production on a client codebase it opened \textbf{87 pull requests in 4 weeks} and ran up to \textbf{10 tickets in parallel}, with an engineer approving every merge.
-  \item Set the code-review and quality bar for AI-written code: audited 87 pull requests and 2,400+ automated review findings, then reworked the agent prompts and skills to produce smaller, more maintainable changes.
-  \item Generalized it from one engagement into a standalone, reusable tool with scripted setup, per-run cost budgets and a monitoring panel.
+  \item Built a multi-agent system on Claude Managed Agents that takes a Jira ticket through the SDLC to a pull request. Coordinator, implementer and reviewer agents write the code and tests, then answer review comments.
+  \item Put it to work on a live client project, where it opened \textbf{87 pull requests in 4 weeks} and handled up to \textbf{10 tickets at once}, with an engineer approving every merge.
+  \item Reviewed all 87 of those pull requests and 2,400+ automated review comments to find where the agents cut corners, then raised the quality bar by reworking their prompts toward smaller changes people can maintain.
+  \item Generalized it into a standalone tool other teams can set up themselves, with cost budgets per run and a monitoring panel.
 \end{itemize}
-\cvgroup{Engineering Lead, executive decision-support AI agent (BCG X product)}
+\cvgroup{Engineering Lead, AI agent for executive decision-making (BCG X product)}
 \begin{itemize}
-  \item Led the implementation of an AI agent that supports executive decisions: frontend design and development, the development model and the developer team.
-  \item Designed a declarative multi-tenant deployment on AWS (CDK, CloudFront, Cognito, WAF) in which a new client-branded frontend is one configuration row, with no code change.
+  \item Led the developers building the agent, set the team\textquotesingle{}s development approach, and designed and built the frontend.
+  \item Designed the AWS deployment so a new client-branded version takes one line of configuration and no code changes (AWS CDK, CloudFront, Cognito, WAF).
 \end{itemize}
 \cvgroup{Full-Stack Engineer, generative AI supply-chain assistant for a German automotive manufacturer}
 \begin{itemize}
-  \item Built full-stack features for a generative AI assistant that answers supply-chain capacity, buildability and cost questions with interactive charts and heatmaps (Angular, Nx, Highcharts, Python, AWS).
-  \item Handed the frontend over to the client\textquotesingle{}s in-house engineering team, including knowledge transfer.
+  \item Developed features end to end for a generative AI assistant that answers supply-chain questions about capacity, buildability and cost with interactive charts and heatmaps (Angular, Python, AWS).
+  \item Handed the frontend over to the client\textquotesingle{}s in-house engineering team and got them up to speed.
 \end{itemize}
-\cvgroup{Earlier client and internal work}
+\cvgroup{Earlier projects}
 \begin{itemize}
-  \item Delivered AI solutions for Fortune 100 clients in supply chain, finance and taxation, from requirements to client handover, working with BCG principals, consultants and case teams.
-  \item Built configurable, rule-based user interfaces reused across client deployments and optimized backend REST APIs to millisecond response times.
-  \item Led a team of engineers in a BCG hackathon to build a generative AI tool that became a full-scale internal project.
-  \item Benchmarked large language models and coding assistants (GPT-4, GitHub Copilot, Llama 70B, Claude Opus, CodeWhisperer) to inform firm-wide AI tooling.
+  \item Delivered AI tools for Fortune 100 clients in supply chain, finance and tax, from first requirements to handover.
+  \item Created rule-based interfaces that could be configured for each new client rather than rebuilt, and brought backend REST API response times down to milliseconds.
+  \item Led a team at a BCG hackathon; the generative AI tool we built there became a full-scale internal project.
+  \item Benchmarked large language models and coding assistants (GPT-4, GitHub Copilot, Llama 70B, Claude Opus, CodeWhisperer) to help BCG choose its AI coding tools.
 \end{itemize}
-\vspace{7pt}
-\needspace{4\baselineskip}\cvrow{\textbf{Accenture Technology}}{India}
-\cvrow{\textit{Senior Software Engineer}}{Sep 2020 - Apr 2023}
+\vspace{9pt}
+\cvtitle{Senior Software Engineer}
+\cvmeta{Accenture Technology | India | Sep 2020 - Apr 2023}
 \begin{itemize}
-  \item Led the migration of the application from on-premises Linux to Azure Kubernetes Service (AKS) and trained the deployment team to run AKS deployments and DevOps pipelines.
-  \item Designed and built from scratch a scalable, event-driven backend for a metaverse trust-and-safety application: Kafka microservices with the transactional outbox pattern and KEDA autoscaling.
-  \item Cut image-processing time from \textbf{about 30 minutes to under 5 seconds}, with no loss in output quality, by building a Linux-native API on open-source components.
-  \item Raised AI data-capture accuracy \textbf{5x} by integrating Azure Form Recognizer and AWS Rekognition behind resilient, asynchronous APIs with callbacks and retries.
-  \item Presented solutions to senior executives; recognized with the TechStar and ACE awards.
+  \item Led the migration from on-premises Linux servers to Azure Kubernetes Service (AKS), then trained the deployment team to run it and its DevOps pipelines on their own.
+  \item Created the backend of a metaverse trust-and-safety app from scratch as scalable, event-driven Kafka microservices, with the transactional outbox pattern and KEDA autoscaling.
+  \item Rebuilt an image-processing step that took about 30 minutes so it runs in \textbf{under 5 seconds} with no loss in quality, using a Linux-native API built on open-source tools.
+  \item Made AI data capture \textbf{5x more accurate} by combining Azure Form Recognizer and AWS Rekognition behind resilient asynchronous APIs with callbacks and retries.
+  \item Presented our work to senior executives and received the TechStar and ACE awards.
 \end{itemize}
-\cvsection{SKILLS}
-\textbf{Leadership:} Technical leadership, team leadership, mentoring, cross-functional collaboration, stakeholder management, Agile and Scrum, sprint and release planning, code review, Architecture Decision Records (ADRs)\par\vspace{1.5pt}
-\textbf{AI and agents:} Generative AI, large language models (LLMs), AI agents, multi-agent systems, agentic workflows, prompt engineering, LLM evaluation, Claude Managed Agents, Claude Code, GitHub Copilot\par\vspace{1.5pt}
-\textbf{Architecture:} System design, microservices, event-driven architecture, distributed systems, REST APIs, data modeling, multi-tenancy, application security\par\vspace{1.5pt}
-\textbf{Languages:} TypeScript, JavaScript, Python, Java, C\#, SQL\par\vspace{1.5pt}
-\textbf{Frontend:} React, Next.js, Angular, Nx, Tailwind CSS, Highcharts, progressive web apps (PWA), responsive design\par\vspace{1.5pt}
-\textbf{Backend:} Node.js, Express, MedusaJS, Prisma, PostgreSQL, Redis, Apache Kafka, Spring Boot, .NET, Django\par\vspace{1.5pt}
-\textbf{Cloud and DevOps:} Google Cloud Platform (GCP), Cloud Run, AWS, Microsoft Azure, Docker, Kubernetes, Terraform, infrastructure as code (IaC), serverless, GitHub Actions, CI/CD, automated testing\par\vspace{1.5pt}
-\cvsection{EDUCATION}
-\needspace{4\baselineskip}\cvrow{\textbf{Bachelor of Technology (B.Tech), Computer Science and Engineering}}{2016 - 2020}
-Amity University, Noida, India\par
-\cvsection{CERTIFICATIONS}
+\cvsection{Skills}
+\textbf{Leadership:} Technical leadership, team leadership, mentoring, cross-functional collaboration, stakeholder management, Agile and Scrum, sprint and release planning, code review, architecture decision records (ADRs)\par\vspace{2.5pt}
+\textbf{AI and agents:} Generative AI, large language models (LLMs), AI agents, multi-agent systems, agentic workflows, prompt engineering, LLM evaluation, Claude Managed Agents, Claude Code, GitHub Copilot\par\vspace{2.5pt}
+\textbf{Architecture:} System design, microservices, event-driven architecture, distributed systems, REST APIs, data modeling, multi-tenancy, application security\par\vspace{2.5pt}
+\textbf{Languages:} TypeScript, JavaScript, Python, Java, C\#, SQL\par\vspace{2.5pt}
+\textbf{Frontend:} React, Next.js, Angular, Nx, Tailwind CSS, Highcharts, progressive web apps (PWA), responsive design\par\vspace{2.5pt}
+\textbf{Backend:} Node.js, Express, MedusaJS, Prisma, PostgreSQL, Redis, Apache Kafka, Spring Boot, .NET, Django\par\vspace{2.5pt}
+\textbf{Cloud and DevOps:} Google Cloud Platform (GCP), Cloud Run, AWS, Microsoft Azure, Docker, Kubernetes, Terraform, infrastructure as code (IaC), serverless, GitHub Actions, CI/CD, automated testing\par\vspace{2.5pt}
+\cvsection{Education}
+\cvtitle{Bachelor of Technology (B.Tech), Computer Science and Engineering}
+\cvmeta{Amity University, Noida, India | 2016 - 2020}
+\cvsection{Certifications}
 Professional Scrum Product Owner I (PSPO I), Scrum.org, 2024\par
 Microsoft Certified: Azure AI Fundamentals (AI-900), Microsoft, 2021\par
 Microsoft Certified: Azure Fundamentals (AZ-900), Microsoft, 2021\par
-\cvsection{PUBLICATIONS}
-Stock Market Analysis using Supervised Machine Learning. K. Pahwa and N. Agarwal. 2019 International Conference on Machine Learning, Big Data, Cloud and Parallel Computing (COMITCon), IEEE. First author; 75+ citations (Crossref).\par
-\cvsection{AWARDS}
+\cvsection{Publications}
+Stock Market Analysis using Supervised Machine Learning. K. Pahwa and N. Agarwal. IEEE COMITCon 2019. First author; 75+ citations (Crossref).\par
+\cvsection{Awards}
 TechStar Award, Accenture, 2022\par
-Accenture Celebrates Excellence (ACE) Award, Individual, Accenture, 2021\par
-Accenture Celebrates Excellence (ACE) Award, Group, Accenture, 2021\par
+Accenture Celebrates Excellence (ACE) Awards, Individual and Group, Accenture, 2021\par
 \end{document}

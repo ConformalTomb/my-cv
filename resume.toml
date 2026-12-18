@@ -11,11 +11,12 @@ email = "kunalpahwa2708@gmail.com"
 links = ["linkedin.com/in/kunal-pahwa"]
 keywords = "Engineering Lead, Technical Lead, Team Leadership, Generative AI, AI Agents, Multi-Agent Systems, LLMs, Full-Stack, System Design, TypeScript, Python, React, Next.js, Node.js, PostgreSQL, GCP, AWS, Azure, Terraform, Kubernetes"
 summary = """
-Engineering lead with 6+ years of experience building and shipping AI and full-stack products
-for global enterprises, including Fortune 100 clients, at BCG X and Accenture. Leads
-cross-functional delivery end to end: system design, sprint and release planning, code review
-and client stakeholder management, while staying hands-on in the code. Core stack: TypeScript,
-Python, React, Next.js, Node.js, PostgreSQL, Terraform, GCP, AWS, Azure.
+I'm an engineering lead at BCG X, and I like taking products from a blank page to production
+with a small team, shaping the architecture, planning the work and still writing a good share
+of the code. Over six years at BCG X and Accenture I've shipped AI and full-stack products for
+global companies, including Fortune 100 clients. Lately much of my work is on AI agents that
+write production code alongside the team, and on keeping what they produce easy for people to
+maintain.
 """
 
 [[experience]]
@@ -26,47 +27,48 @@ start = "May 2023"
 end = "Present"
 
   [[experience.groups]]
-  heading = "Build Lead, veterinary e-commerce platform for a global animal-health company"
+  heading = "Build Lead, pet-medicine e-commerce platform for a global animal-health company"
   bullets = [
-    "Own end-to-end delivery of a three-portal e-commerce platform (pet-owner storefront, veterinary clinic portal, operations console), leading 3 engineers across system and data architecture, UI and implementation.",
-    "Shipped the first alpha release in **under 10 weeks** and stood up a QA environment for testing with veterinary clinics.",
-    "Designed the system: Next.js portals on a TypeScript, Node.js and Express core API and a MedusaJS commerce engine over PostgreSQL and Redis, serverless on Google Cloud Run; recorded **80+ architecture decisions** as ADRs.",
-    "Moved catalog, cart, checkout, orders and pricing onto MedusaJS after a proof of concept, replacing an in-flight hand-built backend, and integrated Stripe, SAP Customer Data Cloud, Salsify, Twilio and SendGrid.",
-    "Built the CI/CD and infrastructure as code: Terraform-managed dev and QA environments, GitHub Actions pipelines with Docker builds, automated testing and CodeQL security scanning, and a preview deployment for every pull request.",
-    "Run the engineering backlog and sprint and release planning (**160+ tickets** written), turning product and Figma design requirements into specifications that engineers and coding agents can execute.",
-    "Work cross-functionally with the client's product, design, security, data and privacy teams; led a security review that tightened network access.",
+    "Lead a team of 3 engineers and own delivery end to end on a platform with three portals, one each for pet owners, veterinary clinics and the client's operations team.",
+    "Shipped the first alpha in **under 10 weeks**, then put it in front of veterinary clinics for testing.",
+    "Designed the system (React and Next.js, a TypeScript Node.js API, MedusaJS, PostgreSQL and Redis, serverless on Google Cloud Run) and recorded the reasoning in 80+ architecture decision records for whoever joins next.",
+    "Proposed swapping a half-built custom commerce backend for MedusaJS, backed the idea with a proof of concept, then moved catalog, cart, checkout, orders and pricing onto it.",
+    "Connected payments through Stripe, customer accounts through SAP Customer Data Cloud, product data from Salsify, and texts and emails through Twilio and SendGrid.",
+    "Built the CI/CD pipeline (GitHub Actions, Docker and Terraform infrastructure as code) so every pull request gets its own preview environment, automated testing and a CodeQL security scan before anyone reviews it.",
+    "Run sprint and release planning, turning product ideas and Figma designs into tickets clear enough for an engineer or a coding agent to pick up (160+ written so far).",
+    "Work with client stakeholders in product, design, security and privacy; led a security review that tightened network access.",
   ]
 
   [[experience.groups]]
-  heading = "Creator, autonomous software delivery pipeline (BCG X internal tool)"
+  heading = "Creator, AI agent pipeline that turns Jira tickets into pull requests (BCG X internal tool)"
   bullets = [
-    "Built a multi-agent system on Claude Managed Agents that automates the SDLC from Jira ticket to pull request: coordinator, implementer and reviewer agents write code and tests and answer review comments.",
-    "In production on a client codebase it opened **87 pull requests in 4 weeks** and ran up to **10 tickets in parallel**, with an engineer approving every merge.",
-    "Set the code-review and quality bar for AI-written code: audited 87 pull requests and 2,400+ automated review findings, then reworked the agent prompts and skills to produce smaller, more maintainable changes.",
-    "Generalized it from one engagement into a standalone, reusable tool with scripted setup, per-run cost budgets and a monitoring panel.",
+    "Built a multi-agent system on Claude Managed Agents that takes a Jira ticket through the SDLC to a pull request. Coordinator, implementer and reviewer agents write the code and tests, then answer review comments.",
+    "Put it to work on a live client project, where it opened **87 pull requests in 4 weeks** and handled up to **10 tickets at once**, with an engineer approving every merge.",
+    "Reviewed all 87 of those pull requests and 2,400+ automated review comments to find where the agents cut corners, then raised the quality bar by reworking their prompts toward smaller changes people can maintain.",
+    "Generalized it into a standalone tool other teams can set up themselves, with cost budgets per run and a monitoring panel.",
   ]
 
   [[experience.groups]]
-  heading = "Engineering Lead, executive decision-support AI agent (BCG X product)"
+  heading = "Engineering Lead, AI agent for executive decision-making (BCG X product)"
   bullets = [
-    "Led the implementation of an AI agent that supports executive decisions: frontend design and development, the development model and the developer team.",
-    "Designed a declarative multi-tenant deployment on AWS (CDK, CloudFront, Cognito, WAF) in which a new client-branded frontend is one configuration row, with no code change.",
+    "Led the developers building the agent, set the team's development approach, and designed and built the frontend.",
+    "Designed the AWS deployment so a new client-branded version takes one line of configuration and no code changes (AWS CDK, CloudFront, Cognito, WAF).",
   ]
 
   [[experience.groups]]
   heading = "Full-Stack Engineer, generative AI supply-chain assistant for a German automotive manufacturer"
   bullets = [
-    "Built full-stack features for a generative AI assistant that answers supply-chain capacity, buildability and cost questions with interactive charts and heatmaps (Angular, Nx, Highcharts, Python, AWS).",
-    "Handed the frontend over to the client's in-house engineering team, including knowledge transfer.",
+    "Developed features end to end for a generative AI assistant that answers supply-chain questions about capacity, buildability and cost with interactive charts and heatmaps (Angular, Python, AWS).",
+    "Handed the frontend over to the client's in-house engineering team and got them up to speed.",
   ]
 
   [[experience.groups]]
-  heading = "Earlier client and internal work"
+  heading = "Earlier projects"
   bullets = [
-    "Delivered AI solutions for Fortune 100 clients in supply chain, finance and taxation, from requirements to client handover, working with BCG principals, consultants and case teams.",
-    "Built configurable, rule-based user interfaces reused across client deployments and optimized backend REST APIs to millisecond response times.",
-    "Led a team of engineers in a BCG hackathon to build a generative AI tool that became a full-scale internal project.",
-    "Benchmarked large language models and coding assistants (GPT-4, GitHub Copilot, Llama 70B, Claude Opus, CodeWhisperer) to inform firm-wide AI tooling.",
+    "Delivered AI tools for Fortune 100 clients in supply chain, finance and tax, from first requirements to handover.",
+    "Created rule-based interfaces that could be configured for each new client rather than rebuilt, and brought backend REST API response times down to milliseconds.",
+    "Led a team at a BCG hackathon; the generative AI tool we built there became a full-scale internal project.",
+    "Benchmarked large language models and coding assistants (GPT-4, GitHub Copilot, Llama 70B, Claude Opus, CodeWhisperer) to help BCG choose its AI coding tools.",
   ]
 
 [[experience]]
@@ -76,16 +78,16 @@ title = "Senior Software Engineer"
 start = "Sep 2020"
 end = "Apr 2023"
 bullets = [
-  "Led the migration of the application from on-premises Linux to Azure Kubernetes Service (AKS) and trained the deployment team to run AKS deployments and DevOps pipelines.",
-  "Designed and built from scratch a scalable, event-driven backend for a metaverse trust-and-safety application: Kafka microservices with the transactional outbox pattern and KEDA autoscaling.",
-  "Cut image-processing time from **about 30 minutes to under 5 seconds**, with no loss in output quality, by building a Linux-native API on open-source components.",
-  "Raised AI data-capture accuracy **5x** by integrating Azure Form Recognizer and AWS Rekognition behind resilient, asynchronous APIs with callbacks and retries.",
-  "Presented solutions to senior executives; recognized with the TechStar and ACE awards.",
+  "Led the migration from on-premises Linux servers to Azure Kubernetes Service (AKS), then trained the deployment team to run it and its DevOps pipelines on their own.",
+  "Created the backend of a metaverse trust-and-safety app from scratch as scalable, event-driven Kafka microservices, with the transactional outbox pattern and KEDA autoscaling.",
+  "Rebuilt an image-processing step that took about 30 minutes so it runs in **under 5 seconds** with no loss in quality, using a Linux-native API built on open-source tools.",
+  "Made AI data capture **5x more accurate** by combining Azure Form Recognizer and AWS Rekognition behind resilient asynchronous APIs with callbacks and retries.",
+  "Presented our work to senior executives and received the TechStar and ACE awards.",
 ]
 
 [[skills]]
 label = "Leadership"
-items = "Technical leadership, team leadership, mentoring, cross-functional collaboration, stakeholder management, Agile and Scrum, sprint and release planning, code review, Architecture Decision Records (ADRs)"
+items = "Technical leadership, team leadership, mentoring, cross-functional collaboration, stakeholder management, Agile and Scrum, sprint and release planning, code review, architecture decision records (ADRs)"
 
 [[skills]]
 label = "AI and agents"
@@ -133,7 +135,7 @@ issuer = "Microsoft"
 year = 2021
 
 [[publications]]
-text = "Stock Market Analysis using Supervised Machine Learning. K. Pahwa and N. Agarwal. 2019 International Conference on Machine Learning, Big Data, Cloud and Parallel Computing (COMITCon), IEEE. First author; 75+ citations (Crossref)."
+text = "Stock Market Analysis using Supervised Machine Learning. K. Pahwa and N. Agarwal. IEEE COMITCon 2019. First author; 75+ citations (Crossref)."
 
 [[awards]]
 name = "TechStar Award"
@@ -141,11 +143,6 @@ issuer = "Accenture"
 year = 2022
 
 [[awards]]
-name = "Accenture Celebrates Excellence (ACE) Award, Individual"
-issuer = "Accenture"
-year = 2021
-
-[[awards]]
-name = "Accenture Celebrates Excellence (ACE) Award, Group"
+name = "Accenture Celebrates Excellence (ACE) Awards, Individual and Group"
 issuer = "Accenture"
 year = 2021
