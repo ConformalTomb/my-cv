@@ -1,0 +1,151 @@
+# Single source for every resume format. Edit here, then run `make`.
+# Keep the text plain ASCII: no accents, curly quotes, or dashes other than "-".
+# Wrap a few headline numbers in **double asterisks** to bold them. Use it sparingly.
+
+[basics]
+name = "Kunal Pahwa"
+headline = "Engineering Lead | Generative AI, AI Agents, Full-Stack Platforms"
+location = "New Delhi, India"
+phone = "+91 97179 65210"
+email = "kunalpahwa2708@gmail.com"
+links = ["linkedin.com/in/kunal-pahwa"]
+keywords = "Engineering Lead, Technical Lead, Team Leadership, Generative AI, AI Agents, Multi-Agent Systems, LLMs, Full-Stack, System Design, TypeScript, Python, React, Next.js, Node.js, PostgreSQL, GCP, AWS, Azure, Terraform, Kubernetes"
+summary = """
+Engineering lead with 6+ years of experience building and shipping AI and full-stack products
+for global enterprises, including Fortune 100 clients, at BCG X and Accenture. Leads
+cross-functional delivery end to end: system design, sprint and release planning, code review
+and client stakeholder management, while staying hands-on in the code. Core stack: TypeScript,
+Python, React, Next.js, Node.js, PostgreSQL, Terraform, GCP, AWS, Azure.
+"""
+
+[[experience]]
+company = "BCG X (Boston Consulting Group)"
+location = "New Delhi, India"
+title = "Senior Delivery AI Software Engineer (Build Lead)"
+start = "May 2023"
+end = "Present"
+
+  [[experience.groups]]
+  heading = "Build Lead, veterinary e-commerce platform for a global animal-health company"
+  bullets = [
+    "Own end-to-end delivery of a three-portal e-commerce platform (pet-owner storefront, veterinary clinic portal, operations console), leading 3 engineers across system and data architecture, UI and implementation.",
+    "Shipped the first alpha release in **under 10 weeks** and stood up a QA environment for testing with veterinary clinics.",
+    "Designed the system: Next.js portals on a TypeScript, Node.js and Express core API and a MedusaJS commerce engine over PostgreSQL and Redis, serverless on Google Cloud Run; recorded **80+ architecture decisions** as ADRs.",
+    "Moved catalog, cart, checkout, orders and pricing onto MedusaJS after a proof of concept, replacing an in-flight hand-built backend, and integrated Stripe, SAP Customer Data Cloud, Salsify, Twilio and SendGrid.",
+    "Built the CI/CD and infrastructure as code: Terraform-managed dev and QA environments, GitHub Actions pipelines with Docker builds, automated testing and CodeQL security scanning, and a preview deployment for every pull request.",
+    "Run the engineering backlog and sprint and release planning (**160+ tickets** written), turning product and Figma design requirements into specifications that engineers and coding agents can execute.",
+    "Work cross-functionally with the client's product, design, security, data and privacy teams; led a security review that tightened network access.",
+  ]
+
+  [[experience.groups]]
+  heading = "Creator, autonomous software delivery pipeline (BCG X internal tool)"
+  bullets = [
+    "Built a multi-agent system on Claude Managed Agents that automates the SDLC from Jira ticket to pull request: coordinator, implementer and reviewer agents write code and tests and answer review comments.",
+    "In production on a client codebase it opened **87 pull requests in 4 weeks** and ran up to **10 tickets in parallel**, with an engineer approving every merge.",
+    "Set the code-review and quality bar for AI-written code: audited 87 pull requests and 2,400+ automated review findings, then reworked the agent prompts and skills to produce smaller, more maintainable changes.",
+    "Generalized it from one engagement into a standalone, reusable tool with scripted setup, per-run cost budgets and a monitoring panel.",
+  ]
+
+  [[experience.groups]]
+  heading = "Engineering Lead, executive decision-support AI agent (BCG X product)"
+  bullets = [
+    "Led the implementation of an AI agent that supports executive decisions: frontend design and development, the development model and the developer team.",
+    "Designed a declarative multi-tenant deployment on AWS (CDK, CloudFront, Cognito, WAF) in which a new client-branded frontend is one configuration row, with no code change.",
+  ]
+
+  [[experience.groups]]
+  heading = "Full-Stack Engineer, generative AI supply-chain assistant for a German automotive manufacturer"
+  bullets = [
+    "Built full-stack features for a generative AI assistant that answers supply-chain capacity, buildability and cost questions with interactive charts and heatmaps (Angular, Nx, Highcharts, Python, AWS).",
+    "Handed the frontend over to the client's in-house engineering team, including knowledge transfer.",
+  ]
+
+  [[experience.groups]]
+  heading = "Earlier client and internal work"
+  bullets = [
+    "Delivered AI solutions for Fortune 100 clients in supply chain, finance and taxation, from requirements to client handover, working with BCG principals, consultants and case teams.",
+    "Built configurable, rule-based user interfaces reused across client deployments and optimized backend REST APIs to millisecond response times.",
+    "Led a team of engineers in a BCG hackathon to build a generative AI tool that became a full-scale internal project.",
+    "Benchmarked large language models and coding assistants (GPT-4, GitHub Copilot, Llama 70B, Claude Opus, CodeWhisperer) to inform firm-wide AI tooling.",
+  ]
+
+[[experience]]
+company = "Accenture Technology"
+location = "India"
+title = "Senior Software Engineer"
+start = "Sep 2020"
+end = "Apr 2023"
+bullets = [
+  "Led the migration of the application from on-premises Linux to Azure Kubernetes Service (AKS) and trained the deployment team to run AKS deployments and DevOps pipelines.",
+  "Designed and built from scratch a scalable, event-driven backend for a metaverse trust-and-safety application: Kafka microservices with the transactional outbox pattern and KEDA autoscaling.",
+  "Cut image-processing time from **about 30 minutes to under 5 seconds**, with no loss in output quality, by building a Linux-native API on open-source components.",
+  "Raised AI data-capture accuracy **5x** by integrating Azure Form Recognizer and AWS Rekognition behind resilient, asynchronous APIs with callbacks and retries.",
+  "Presented solutions to senior executives; recognized with the TechStar and ACE awards.",
+]
+
+[[skills]]
+label = "Leadership"
+items = "Technical leadership, team leadership, mentoring, cross-functional collaboration, stakeholder management, Agile and Scrum, sprint and release planning, code review, Architecture Decision Records (ADRs)"
+
+[[skills]]
+label = "AI and agents"
+items = "Generative AI, large language models (LLMs), AI agents, multi-agent systems, agentic workflows, prompt engineering, LLM evaluation, Claude Managed Agents, Claude Code, GitHub Copilot"
+
+[[skills]]
+label = "Architecture"
+items = "System design, microservices, event-driven architecture, distributed systems, REST APIs, data modeling, multi-tenancy, application security"
+
+[[skills]]
+label = "Languages"
+items = "TypeScript, JavaScript, Python, Java, C#, SQL"
+
+[[skills]]
+label = "Frontend"
+items = "React, Next.js, Angular, Nx, Tailwind CSS, Highcharts, progressive web apps (PWA), responsive design"
+
+[[skills]]
+label = "Backend"
+items = "Node.js, Express, MedusaJS, Prisma, PostgreSQL, Redis, Apache Kafka, Spring Boot, .NET, Django"
+
+[[skills]]
+label = "Cloud and DevOps"
+items = "Google Cloud Platform (GCP), Cloud Run, AWS, Microsoft Azure, Docker, Kubernetes, Terraform, infrastructure as code (IaC), serverless, GitHub Actions, CI/CD, automated testing"
+
+[[education]]
+degree = "Bachelor of Technology (B.Tech), Computer Science and Engineering"
+school = "Amity University, Noida, India"
+start = "2016"
+end = "2020"
+
+[[certifications]]
+name = "Professional Scrum Product Owner I (PSPO I)"
+issuer = "Scrum.org"
+year = 2024
+
+[[certifications]]
+name = "Microsoft Certified: Azure AI Fundamentals (AI-900)"
+issuer = "Microsoft"
+year = 2021
+
+[[certifications]]
+name = "Microsoft Certified: Azure Fundamentals (AZ-900)"
+issuer = "Microsoft"
+year = 2021
+
+[[publications]]
+text = "Stock Market Analysis using Supervised Machine Learning. K. Pahwa and N. Agarwal. 2019 International Conference on Machine Learning, Big Data, Cloud and Parallel Computing (COMITCon), IEEE. First author; 75+ citations (Crossref)."
+
+[[awards]]
+name = "TechStar Award"
+issuer = "Accenture"
+year = 2022
+
+[[awards]]
+name = "Accenture Celebrates Excellence (ACE) Award, Individual"
+issuer = "Accenture"
+year = 2021
+
+[[awards]]
+name = "Accenture Celebrates Excellence (ACE) Award, Group"
+issuer = "Accenture"
+year = 2021

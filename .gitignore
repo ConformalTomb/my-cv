@@ -1,0 +1,17 @@
+build/
+dist/
+.DS_Store
+__pycache__/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/

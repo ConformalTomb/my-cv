@@ -1,10 +1,17 @@
-NAME=cv
+# Edit resume.toml, then run `make`. Outputs land in dist/; cv.tex is regenerated for the site build.
+# Needs a Python 3.11+ with python-docx; pick another with `make PYTHON=/path/to/python3`.
+PYTHON ?= python3
 
-all:
-	latexmk -pdf ${NAME}.tex
+all: build check
 
-clean:
-	rm -f ${NAME}.aux ${NAME}.bbl ${NAME}.bcf ${NAME}.fdb_latexmk ${NAME}.fls ${NAME}.log ${NAME}.out ${NAME}.run.xml ${NAME}.blg ${NAME}.toc *\~
+build:
+	$(PYTHON) build.py
 
-distclean: clean
-	rm -f ${NAME}.pdf
+check:
+	$(PYTHON) build.py check
+
+# Keyword coverage. Save a job ad as job.txt and run `make match JOB=job.txt` to score against it.
+match:
+	$(PYTHON) build.py match $(JOB)
+
+.PHONY: all build check match

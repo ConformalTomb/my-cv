@@ -1,51 +1,57 @@
-# autoCV
+# Kunal Pahwa: resume
 
-A clean CV template in LaTeX along with a GitHub action that complies the `*.tex` file and publishes a new PDF version when new changes are pushed to the repo
+One source file, built into every format a job application asks for.
 
-## Template Design
+## Edit and build
 
-The template is designed to be clean with sections for
-- Tabular sections for Work Experience, Education and Projects
-- Support for including a list of publications read from a `*.bib` file
-- Header with Font Awesome icons
+1. Edit `resume.toml`. It is plain text: no LaTeX, and ASCII only. Wrap a number in
+   `**double asterisks**` to bold it; keep that to a handful of headline results.
+2. Run `make`. If your default `python3` lacks `python-docx`, point it at one that has it:
+   `make PYTHON=~/.pyenv/versions/3.12.1/bin/python3`.
 
-## Quickstart
-- Fork this repo (you can use the `Use this template` button)
-- Modify the `cv.tex` file and push changes to your repo
-- The complied PDF will be available under the `build` branch
+`make` writes these files and then checks them:
 
-You can get a direct link to the generated PDF which you can use on your website, LinkedIn etc. that will always point to the latest version of your CV. Once your site is published, your CV will be accessible at: `https://username.github.io/repo-name/`
+| File | Use |
+|---|---|
+| `dist/a4/Kunal_Pahwa_Resume.pdf` and `.docx` | India, Europe, UK, Middle East, APAC |
+| `dist/us-letter/Kunal_Pahwa_Resume.pdf` and `.docx` | United States |
+| `dist/Kunal_Pahwa_Resume.txt` | Application forms that ask you to paste a resume |
+| `cv.tex` | Generated. The GitHub workflow compiles it into the published `cv.pdf` |
 
-For this, after editing your copy of `cv.tex` and pushing changes to your repo, under Settings -> Pages set your Github Pages source to the `build` directory
+Upload the PDF by default. If a portal's auto-fill gets fields wrong, upload the DOCX instead.
 
-![](https://i.imgur.com/lwATw1o.png)
+Needs Python 3.11+, `python-docx`, `pdflatex`, and Poppler (`pdftotext`, `pdfinfo`, `pdffonts`).
+LibreOffice is optional; with it, the check also counts the pages of the Word files.
 
-## This template on Overleaf
+## What the check proves
 
-<a href="https://www.overleaf.com/latex/templates/autocv/scfvqfpxncwb"><img alt="Overleaf" src="https://img.shields.io/badge/Overleaf-47A141.svg?style=for-the-badge&logo=Overleaf&logoColor=white"/></a>
+`make check` reads each built file back the way a resume parser would and fails if:
 
-Also, if you have a premium subscription to Overleaf, you can use Overleaf's GitHub integration to push changes to your GitHub repo directly from Overleaf.
+- the PDF text differs from the plain-text master in any of three extraction modes
+  (layout analysis, content-stream order, fixed layout)
+- the Word text differs from the plain-text master, or the file has a table or header/footer text
+- email, phone or profile link is not readable as plain text
+- section headings are missing or out of order, or a job's dates are not next to its title
+- any character is outside ASCII, a font lacks a Unicode map, or a file runs past two pages
 
-## Compiling the CV on your local computer
-- type `make` in the `autoCV` directory to produce file `cv.pdf`
-- you can optionally type `make clean` or `make distclean` to remove intermediate files
+## Keyword coverage
 
-## Detailed Instructions..
+`keywords.txt` lists terms that engineering-lead and AI-engineering job ads commonly screen for.
+`make match` shows which of them your experience bullets mention, which appear only in the
+skills list, and which are missing. To tailor for one application, save the job ad as `job.txt`
+and run `make match JOB=job.txt`: it scores you against only the terms that ad uses.
+Add a term to `keywords.txt` when a job ad uses one the list lacks.
 
-[.. are available here](https://github.com/jitinnair1/autoCV/wiki/How-to-use-autoCV:-Detailed-Instructions)
+A term in a bullet beats the same term in the skills list: parsers count both, but recruiters
+look for evidence. Only add a term you can back up in an interview.
 
-## More options
-- If you'd like a custom URL like `cv.name.com` check out [this page](https://github.com/jitinnair1/autoCV/wiki/Custom-URL-for-your-CV)
-- If you want to add use different versions of the CV for different langauges, you can modify the script [as seen here](https://github.com/MateusRosario/myAutoCV/blob/main/.github/workflows/build.yml) (from Mateus Rosario's [fork](https://github.com/MateusRosario/myAutoCV) of this repo)  
+## Layout rules
 
-## Issues
-Please start a new discussion or issue if you encounter problems
+The layout is deliberately plain, because each of these breaks some parser:
+tables, columns, right-aligned dates, icons, text boxes, page headers and footers,
+ligatures, and words hyphenated across lines.
 
-PS: If you liked the template, do star :star: it! Thanks!
+## Credits
 
-
-### Also, check out:
-
-- [gradfolio](https://github.com/jitinnair1/gradfolio) - a minimal, quick-setup template for a personal website/portfolio
-- [Tail](https://github.com/jitinnair1/tail) - a minimal, quick-setup template for a blog
-
+The publishing workflow is adapted from [autoCV](https://github.com/jitinnair1/autoCV)
+by Jitin Nair (MIT License).

@@ -1,0 +1,98 @@
+# Terms that engineering-lead and AI-engineering job ads commonly screen for.
+# One term per line: "Name: synonym | synonym". Matching ignores case and a plural s.
+# `python3 build.py match` scores the resume against this list;
+# `python3 build.py match job.txt` scores it against the terms that appear in a job ad.
+
+# Leadership and delivery
+Technical leadership: technical leadership | tech lead | technical lead | engineering lead
+Team leadership: team leadership | led a team | leading 3 engineers | developer team
+People management: people management | line management | direct reports | managed a team
+Hiring and interviewing: hiring | recruiting | interviewing
+Mentoring and coaching: mentoring | mentored | coaching | trained
+Performance reviews: performance reviews | performance management | career development
+Cross-functional collaboration: cross-functional | cross-functionally
+Stakeholder management: stakeholder
+Product roadmap: roadmap
+End-to-end ownership: end-to-end | end to end
+Agile and Scrum: agile | scrum
+Sprint planning: sprint
+Release planning: release planning | release
+Code review: code review | review comments
+Engineering standards: engineering standards | best practices | quality bar
+Architecture decisions: architecture decision | ADR
+Product ownership: product owner | product development
+Client-facing delivery: client | customer
+Knowledge transfer: knowledge transfer | handover | handed
+
+# Architecture and engineering
+System design: system design | system architecture
+Microservices: microservices | microservice
+Event-driven architecture: event-driven
+Distributed systems: distributed systems
+REST APIs: REST API | REST
+Scalability: scalable | scalability | at scale
+Reliability and resilience: reliability | resilient | resiliency
+Performance optimization: optimized | optimization | latency | response time
+Data modeling: data modeling | data architecture | data model
+Application security: security
+Automated testing: automated testing | test automation | unit testing
+SDLC: SDLC | software development life cycle
+Multi-tenancy: multi-tenant | multi-tenancy | multi-brand
+Proof of concept: proof of concept | POC
+
+# AI
+Generative AI: generative AI | GenAI
+Large language models: large language model | LLM
+AI agents: AI agent | agentic
+Multi-agent systems: multi-agent
+Prompt engineering: prompt engineering
+LLM evaluation: LLM evaluation | evaluation | benchmarked | benchmarking
+Retrieval-augmented generation: retrieval-augmented | RAG
+LangChain or LangGraph: LangChain | LangGraph
+MLOps or LLMOps: MLOps | LLMOps
+Machine learning: machine learning
+OpenAI models: OpenAI | GPT-4 | GPT
+Anthropic Claude: Claude
+AI coding tools: GitHub Copilot | Claude Code | coding agent
+
+# Languages and frameworks
+TypeScript: TypeScript
+JavaScript: JavaScript
+Python: Python
+Java: Java
+C#: C#
+SQL: SQL
+React: React
+Next.js: Next.js
+Angular: Angular
+Node.js: Node.js
+Express: Express
+FastAPI: FastAPI
+Spring Boot: Spring Boot
+.NET: .NET
+GraphQL: GraphQL
+Apache Kafka: Kafka
+PostgreSQL: PostgreSQL | Postgres
+Redis: Redis
+
+# Cloud and DevOps
+AWS: AWS | Amazon Web Services
+Google Cloud: GCP | Google Cloud
+Microsoft Azure: Azure
+Docker: Docker
+Kubernetes: Kubernetes | AKS
+Terraform: Terraform
+Infrastructure as code: infrastructure as code | IaC
+CI/CD: CI/CD
+GitHub Actions: GitHub Actions
+DevOps: DevOps
+Serverless: serverless
+Observability and monitoring: observability | monitoring
+Cloud migration: migration
+
+# Domain and tools
+E-commerce: e-commerce | commerce
+Payments: payments | Stripe
+Supply chain: supply chain | supply-chain
+Jira: Jira
+Figma: Figma
